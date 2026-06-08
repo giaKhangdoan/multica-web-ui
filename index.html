@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FlowDesk | Basic Web UX/UI</title>
+    <meta
+      name="description"
+      content="A clean responsive web UX/UI concept for a modern productivity workspace."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="FlowDesk home">
+        <span class="brand-mark">F</span>
+        <span>FlowDesk</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#workspace">Workspace</a>
+        <a href="#pricing">Pricing</a>
+        <a class="nav-action" href="#contact">Start</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Simple team operations</p>
+          <h1>FlowDesk</h1>
+          <p class="hero-text">
+            Plan work, track progress, and keep client updates organized in one quiet,
+            responsive workspace.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#pricing">View plans</a>
+            <a class="button secondary" href="#workspace">Explore UI</a>
+          </div>
+        </div>
+
+        <div class="hero-panel" aria-label="Product preview">
+          <div class="panel-toolbar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="metric-row">
+            <article>
+              <strong>84%</strong>
+              <span>delivery health</span>
+            </article>
+            <article>
+              <strong>18</strong>
+              <span>active tasks</span>
+            </article>
+            <article>
+              <strong>4.8</strong>
+              <span>client rating</span>
+            </article>
+          </div>
+          <div class="timeline">
+            <div>
+              <span class="dot teal"></span>
+              <p>Discovery call booked</p>
+              <small>09:00</small>
+            </div>
+            <div>
+              <span class="dot coral"></span>
+              <p>Design review</p>
+              <small>13:30</small>
+            </div>
+            <div>
+              <span class="dot violet"></span>
+              <p>Launch checklist</p>
+              <small>16:00</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-label="Product image">
+        <img
+          src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1400&q=80"
+          alt="Team collaborating around laptops in a modern office"
+        />
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Core tools</p>
+          <h2>Everything needed for a basic workflow</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="icon">01</span>
+            <h3>Task planning</h3>
+            <p>Build simple task lists, define owners, and scan priority from one page.</p>
+          </article>
+          <article class="feature-card">
+            <span class="icon">02</span>
+            <h3>Status tracking</h3>
+            <p>Use clear status groups and progress totals to keep delivery visible.</p>
+          </article>
+          <article class="feature-card">
+            <span class="icon">03</span>
+            <h3>Client notes</h3>
+            <p>Keep decision notes, meeting highlights, and follow-ups close to the work.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="workspace" class="workspace-section">
+        <div class="workspace-copy">
+          <p class="eyebrow">Workspace</p>
+          <h2>A calm interface for daily updates</h2>
+          <p>
+            The layout prioritizes fast scanning with compact content, balanced contrast,
+            and clear action areas across desktop and mobile.
+          </p>
+        </div>
+
+        <div class="dashboard">
+          <div class="dashboard-head">
+            <div>
+              <span>Project</span>
+              <strong>Website refresh</strong>
+            </div>
+            <button type="button">New task</button>
+          </div>
+          <div class="task-list">
+            <label>
+              <input type="checkbox" checked />
+              <span>Wireframe landing page</span>
+              <em>Done</em>
+            </label>
+            <label>
+              <input type="checkbox" checked />
+              <span>Prepare UX copy</span>
+              <em>Done</em>
+            </label>
+            <label>
+              <input type="checkbox" />
+              <span>Review responsive states</span>
+              <em>Today</em>
+            </label>
+            <label>
+              <input type="checkbox" />
+              <span>Publish final assets</span>
+              <em>Next</em>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section pricing-section">
+        <div class="section-heading">
+          <p class="eyebrow">Estimate</p>
+          <h2>Plan selector</h2>
+        </div>
+        <div class="pricing-layout">
+          <article class="price-card">
+            <h3>Starter</h3>
+            <p>For individual planning and light client updates.</p>
+            <strong>$12</strong>
+            <span>per user / month</span>
+          </article>
+          <article class="price-card featured">
+            <h3>Team</h3>
+            <p>For shared task boards, notes, and reporting.</p>
+            <strong>$28</strong>
+            <span>per user / month</span>
+          </article>
+          <form class="estimate-card" aria-label="Monthly estimate calculator">
+            <label for="users">Team members</label>
+            <input id="users" type="range" min="1" max="20" value="6" />
+            <div class="estimate-output">
+              <span id="memberCount">6 members</span>
+              <strong id="monthlyTotal">$168/mo</strong>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact" class="cta-section">
+        <div>
+          <p class="eyebrow">Ready</p>
+          <h2>Start with a clean, practical interface.</h2>
+        </div>
+        <a class="button primary" href="mailto:hello@example.com">Contact team</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>FlowDesk</span>
+      <span>Basic responsive web UX/UI concept</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
