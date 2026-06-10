@@ -1,0 +1,110 @@
+/* Custom Global Variables & Themes */
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  
+  --bg-primary: #050B14;
+  --text-primary: #FFFFFF;
+  --text-secondary: rgba(240, 244, 255, 0.65);
+  
+  --color-cyan: #00D4FF;
+  --color-purple: #7B2FBE;
+  --color-green: #3AFFA0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+}
+
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #03070d;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 212, 255, 0.2);
+  border-radius: 5px;
+  border: 2px solid #03070d;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 212, 255, 0.4);
+}
+
+/* Layout Utilities */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Underline Slide-in Hover Animation for Desktop Links */
+.nav-link:hover .underline-hover {
+  transform: scaleX(1) !important;
+  transform-origin: left !important;
+}
+
+/* Responsive Overrides */
+@media (max-width: 900px) {
+  .desktop-nav {
+    display: none !important;
+  }
+  .hamburger-btn {
+    display: flex !important;
+  }
+  .badge-2026, .register-btn {
+    display: none !important;
+  }
+  .hero-container {
+    grid-templateColumns: 1fr !important;
+    display: flex !important;
+    flex-direction: column-reverse !important;
+    gap: 3rem !important;
+    text-align: center !important;
+  }
+  .hero-left {
+    align-items: center !important;
+    text-align: center !important;
+  }
+  .hero-subtext {
+    max-width: 100% !important;
+  }
+  .badge-row {
+    justify-content: center !important;
+  }
+  .cta-row {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}
+
+.pulse-element {
+  animation: pulse-slow 3s infinite ease-in-out;
+}
